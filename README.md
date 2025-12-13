@@ -1,21 +1,24 @@
 <div align="center">
-  
-  ![Typing Animation](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&duration=4000&pause=1000&color=4CC9F0&center=true&vCenter=true&width=500&lines=Hello+World!+I'm+Kalp+Patel;A+Passionate+Frontend+Developer;Building+the+Web+of+Tomorrow)
 
-  <img src="https://komarev.com/ghpvc/?username=kalp-cg&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+![Typing Animation](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&duration=4000&pause=1000&color=4CC9F0&center=true&vCenter=true&width=500&lines=Hello+World!+I'm+Kalp+Patel;A+Passionate+Frontend+Developer;Building+the+Web+of+Tomorrow)
+
+<img src="https://komarev.com/ghpvc/?username=kalp-cg&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+
 </div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a **B.Tech CSE student** from **India**, passionate about crafting clean, responsive, and user-friendly web interfaces. My journey is focused on **Frontend Development** with a growing interest in **Full-Stack & Backend Optimization**. I enjoy turning complex ideas into simple, elegant UI experiences and am actively involved in real-world projects and hackathons to bridge the gap between learning and production-level development.
+I'm **Kalp Patel**, a **B.Tech CSE student** from **India** with a passion for building clean, responsive, and user-friendly web interfaces. My journey spans **Frontend Development** with growing expertise in **Full-Stack & Backend Optimization**. I thrive on transforming complex ideas into elegant UI experiences and actively engage in real-world projects and hackathons to bridge academic learning with production-level development.
 
-**🎯 Current Focus:** Deepening my knowledge in the **MERN stack**, **Next.js**, and backend system design fundamentals like caching with **Redis** and **API security**.
+**🎯 Current Learning Focus:** Advanced **MERN Stack**, **Next.js** (App Router, performance), **Redis** (caching, rate limiting), and **API Security** (JWT, OAuth, RBAC).
+
+**✨ Fun Fact:** I enjoy turning complex ideas into simple, clean UI experiences.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack & Skills
 
 ### **Programming Languages**
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
@@ -53,75 +56,76 @@ I'm a **B.Tech CSE student** from **India**, passionate about crafting clean, re
 
 ---
 
-## 📊 My GitHub Stats & Progress
+## 📊 My GitHub Stats & Learning Progress
 
 <div align="center">
-  
-  | GitHub Stats | Top Languages |
-  | :---: | :---: |
-  | ![Kalp's GitHub stats](https://github-readme-stats.vercel.app/api?username=kalp-cg&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=4CC9F0&icon_color=4CC9F0&text_color=ffffff) | ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kalp-cg&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=4CC9F0&text_color=ffffff) |
-  
-  ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=kalp-cg&theme=dark&hide_border=true&background=0d1117&stroke=4CC9F0&fire=4CC9F0&ring=4CC9F0&currStreakLabel=4CC9F0)
+
+| GitHub Stats | Top Languages |
+| :---: | :---: |
+| ![Kalp's GitHub stats](https://github-readme-stats.vercel.app/api?username=kalp-cg&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=4CC9F0&icon_color=4CC9F0&text_color=ffffff) | ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kalp-cg&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=4CC9F0&text_color=ffffff) |
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=kalp-cg&theme=dark&hide_border=true&background=0d1117&stroke=4CC9F0&fire=4CC9F0&ring=4CC9F0&currStreakLabel=4CC9F0)
 
 </div>
 
-### **📈 Learning Journey**
-Here's a visual representation of my current skill progression:
+### **📈 Skill Progression**
+Visual representation of my current skill level (Beginner → Intermediate journey):
 
-- **Frontend Development:** ![85%](https://progress-bar.dev/85/?title=Frontend&color=4CC9F0)
-- **UI/UX Design:** ![70%](https://progress-bar.dev/70/?title=UI/UX+Design&color=2E8B57)
-- **Backend Development:** ![55%](https://progress-bar.dev/55/?title=Backend&color=FFA500)
-- **Databases & Caching:** ![40%](https://progress-bar.dev/40/?title=DB+%26+Caching&color=9370DB)
-- **DevOps & Deployment:** ![25%](https://progress-bar.dev/25/?title=DevOps&color=FF4500)
+- **Frontend Development:** ![85%](https://progress-bar.dev/85/?title=Frontend&color=4CC9F0&width=300)
+- **UI/UX Design:** ![70%](https://progress-bar.dev/70/?title=UI/UX+Design&color=2E8B57&width=300)
+- **Backend Development:** ![55%](https://progress-bar.dev/55/?title=Backend&color=FFA500&width=300)
+- **Databases & Caching:** ![40%](https://progress-bar.dev/40/?title=DB+%26+Caching&color=9370DB&width=300)
+- **DevOps & Deployment:** ![25%](https://progress-bar.dev/25/?title=DevOps&color=FF4500&width=300)
 
 ---
 
-## 🔥 Current Projects
+## 🔥 Featured Projects
 
-### **🌟 [Task Turf](https://github.com/kalp-cg/Task-Turf)**
-A platform connecting users and workers for daily household services.
-- **Tech:** React, Node.js, MongoDB, Tailwind CSS
-- **Role:** Frontend UI, authentication flow, database design, user & worker panels
+### **🏠 [Task Turf](https://github.com/kalp-cg/Task-Turf)**
+A full-stack platform connecting users with service workers for daily household tasks.
+- **Tech:** MERN Stack (MongoDB, Express.js, React, Node.js), Tailwind CSS, JWT Authentication
+- **Role:** Full-stack development with focus on UI/UX, authentication flows, and database design for both user and worker panels.
 
 ### **🤖 [AI Recipe Maker](https://github.com/kalp-cg/ai-recipe-maker)**
-An AI-powered web app that generates recipes based on ingredients and preferences.
-- **Tech:** React, AI APIs, CSS3
-- **Status:** Actively developing
+An intelligent web application that generates customized recipes based on available ingredients and dietary preferences.
+- **Tech:** React, Tailwind CSS, Flask (Python backend), AI/ML APIs (Hugging Face/Gemini)
+- **Focus:** AI integration, responsive UI design, and API consumption.
 
 ### **📄 [PDF Editor Web App](https://github.com/kalp-cg/pdf-editor)**
-Upload, view, and edit PDF files directly in the browser.
-- **Tech:** React, Node.js, PDF libraries
-- **Focus:** File handling and UI interactions
+A browser-based tool for uploading, viewing, and editing PDF documents.
+- **Tech:** React, Node.js (Express), PDF manipulation libraries (PDF-LIB / react-pdf)
+- **Key Features:** File upload, text editing, and annotation capabilities.
 
 ---
 
 ## 🤝 Open to Collaboration
 
-I'm actively looking for opportunities to collaborate on:
-- **Frontend-focused projects** (especially React + Tailwind CSS)
-- **Hackathon teams** (24-hour or weekend events)
-- **Beginner-friendly open-source projects**
+I'm actively seeking collaboration opportunities on:
+- **Frontend-focused projects** (React + Tailwind CSS preferred)
+- **Hackathon teams** (24-hour or weekend coding events)
+- **Beginner-friendly open-source contributions**
+- **Full-stack projects** to expand my backend experience
 
-If you have an interesting project idea or need help with frontend development, feel free to reach out!
+If you're working on something interesting or need a frontend developer, let's connect!
 
 ---
 
 ## 📫 Connect With Me
 
 <div align="center">
-  
-  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kalp-cg)
-  [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@gmail.com)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-profile)
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kalp-cg)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-profile)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
 
 </div>
 
 ---
 
 <div align="center">
-  
-  *"The only way to do great work is to love what you do."* – Steve Jobs
-  
-  Thanks for visiting my profile! Have a great day! ✨
+
+*"The only way to do great work is to love what you do."* – Steve Jobs
+
+Thanks for visiting my profile! Have a great day! ✨
 
 </div>
