@@ -1,4 +1,4 @@
-name: Update chart
+name: Update art
 on:
   schedule:
     - cron: "23 20 * * *" # 1:53 AM IST
@@ -6,16 +6,16 @@ on:
 permissions:
   contents: write
 jobs:
-  chart:
+  art:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
-      - run: python3 chart.py
+      - uses: actions/checkout@v5
+      - run: python3 art.py
         env:
           GITHUB_TOKEN: ${{ github.token }}
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add chart-*.svg
-          git diff --cached --quiet || { git commit -m "Update chart" && git push; }
+          git add art
+          git diff --cached --quiet || { git commit -m "Update art" && git push; }
